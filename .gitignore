@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+build/
+dist/
+*.spec
+reports/session_*/
+reports/experiment_*/
+reports/uploads/
+.venv/
